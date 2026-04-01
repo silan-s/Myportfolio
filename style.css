@@ -1,0 +1,438 @@
+/* =======================
+   Global Styles
+======================= */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #fff;
+  background: linear-gradient(135deg, #0f0f0f, #000);
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Decorative Line */
+.decorative-line {
+  width: 70%;
+  height: 3px;
+  background: linear-gradient(90deg, #00bfff, #007bff, transparent);
+  margin: 4rem auto;
+  opacity: 0.7;
+  border-radius: 5px;
+}
+
+/* =======================
+   Header
+======================= */
+header {
+  background: rgba(17, 17, 17, 0.85);
+  color: #fff;
+  padding: 1rem 0;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 20px rgba(0, 191, 255, 0.2);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00bfff, #1e90ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 18px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #00bfff;
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.8);
+}
+
+/* =======================
+   About Section
+======================= */
+.about {
+  padding: 5rem 0;
+  text-align: center;
+  background: rgba(26, 26, 26, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  margin: 2rem auto;
+}
+
+.profile img {
+  width: 220px;
+  height: 300px;
+  border-radius: 15px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0, 191, 255, 0.3);
+  animation: fadeIn 1.5s ease-in-out;
+  border: 3px solid rgba(0, 191, 255, 0.3);
+}
+
+.profile h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.profile p {
+  font-size: 1.1rem;
+  color: #ccc;
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeInUp 1.5s ease-in-out;
+}
+
+/* =======================
+   Education Section
+======================= */
+.education {
+  padding: 5rem 0;
+  background: rgba(17, 17, 17, 0.9);
+  backdrop-filter: blur(12px);
+}
+
+.education h2 {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1e90ff, #00bfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.education-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 1.5rem;
+}
+
+.education-item {
+  background: rgba(26, 26, 26, 0.9);
+  padding: 1.8rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 191, 255, 0.15);
+  text-align: center;
+  flex: 1 1 30%;
+  min-width: 250px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.education-item:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 12px 35px rgba(0, 191, 255, 0.25);
+}
+
+.education-item h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.7rem;
+  font-weight: 600;
+}
+
+.education-item p {
+  color: #bbb;
+  font-size: 1rem;
+}
+
+/* =======================
+   Skills Section
+======================= */
+.skills {
+  padding: 5rem 0;
+  background: rgba(26, 26, 26, 0.9);
+  backdrop-filter: blur(12px);
+}
+
+.skills h2 {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #1e90ff, #00bfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 1s ease-in-out;
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.skill-item {
+  background: rgba(17, 17, 17, 0.85);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 191, 255, 0.15);
+  text-align: center;
+  width: 160px;
+  transition: all 0.35s ease;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.skill-item:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 191, 255, 0.3);
+}
+
+.skill-item h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* =======================
+   Back to Top Button
+======================= */
+.back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  display: none;
+  background: rgba(255, 255, 255, 0.05);
+  color: #00bfff;
+  border: 2px solid #00bfff;
+  padding: 14px 17px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 22px;
+  transition: all 0.4s ease-in-out;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 5px 20px rgba(0, 191, 255, 0.35);
+}
+
+.back-to-top:hover {
+  background: rgba(0, 191, 255, 0.12);
+  color: #1e90ff;
+  border-color: #1e90ff;
+  transform: translateY(-6px) scale(1.1);
+  box-shadow: 0 10px 30px rgba(30, 144, 255, 0.6);
+}
+
+/* =======================
+   Buttons
+======================= */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.7rem;
+  background: linear-gradient(90deg, #007BFF, #00BFFF);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.35s ease;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #005bb5, #007BFF);
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 191, 255, 0.3);
+}
+
+/* =======================
+   Footer
+======================= */
+footer {
+  background: rgba(17, 17, 17, 0.9);
+  color: #fff;
+  text-align: center;
+  padding: 1.2rem 0;
+  margin-top: 2rem;
+  backdrop-filter: blur(10px);
+  animation: fadeInUp 1s ease-in-out;
+  border-top: 1px solid rgba(0, 191, 255, 0.2);
+}
+
+footer p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #aaa;
+}
+
+/* =======================
+   Animations
+======================= */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* =======================
+   MOBILE RESPONSIVE
+======================= */
+
+@media (max-width: 768px) {
+
+  /* Header */
+  @media (max-width: 768px) {
+
+  nav ul {
+    display: flex;
+    flex-direction: row;   /* 👈 change this */
+    justify-content: center;
+    flex-wrap: wrap;       /* important */
+    gap: 8px;
+  }
+
+  nav ul li {
+    margin: 0 5px;
+  }
+
+  nav ul li a {
+    font-size: 0.8rem;  /* chota karo taki fit ho jaye */
+  }
+}
+
+  nav ul li {
+    margin: 5px 0;
+  }
+
+  /* About Section */
+  .profile img {
+    width: 150px;
+    height: auto;
+  }
+
+  .profile h2 {
+    font-size: 1.6rem;
+  }
+
+  .profile p {
+    font-size: 0.95rem;
+    padding: 0 10px;
+  }
+
+  /* Education Section */
+  .education-details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .education-item {
+    width: 100%;
+  }
+
+  /* Skills */
+  .skills ul {
+    padding-left: 20px;
+  }
+
+  /* Project */
+  .project-item {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  /* Button */
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  /* Container */
+  .container {
+    width: 95%;
+  }
+
+  /* Decorative Line */
+  .decorative-line {
+    width: 90%;
+  }
+}
+
+/* =======================
+   SMALL MOBILE (Extra)
+======================= */
+
+@media (max-width: 480px) {
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  .profile img {
+    width: 120px;
+  }
+
+  .profile h2 {
+    font-size: 1.4rem;
+  }
+
+  .profile p {
+    font-size: 0.85rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.contact-form textarea {
+  resize: none;
+}
